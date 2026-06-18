@@ -24,7 +24,7 @@ An intelligent course recommendation system that uses LinkedIn OAuth to analyze 
 ### 1. Clone & Navigate
 
 ```bash
-cd "/Users/karthikvangapandu/Desktop/deepu porfoilio/linkedin-course-recommender"
+cd "/Users/akula/Desktop/deepu/linkedin-course-recommender"
 ```
 
 ### 2. Activate Virtual Environment
@@ -182,10 +182,7 @@ Target: **90-94%** recommendation accuracy using ensemble of:
 - BERT semantic matching
 - Bayesian ranking
 
-## 📞 Support
 
-Built by: Karthik Vangapandu  
-Project Timeline: 5 Sundays (Nov 23 - Dec 21, 2025)
 
 ---
 
